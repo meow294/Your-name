@@ -1,0 +1,126 @@
+{
+  "name": "Your Name",
+  "description": "Deep midnight navy theme inspired by Your Name with glowing comet cyan, electric blue, and starlight accents",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "You",
+      "discord_id": "0"
+    }
+  ],
+  "semanticColors": {
+    "ANDROID_RIPPLE": [
+      "#233C67"
+    ],
+    "CONTEXT_MENU_BACKDROP_BACKGROUND": [
+      "#3B7AF666"
+    ],
+    "CHAT_BACKGROUND": [
+      "#0A1429B3"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#6BE4FF"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#0A1429"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#3B7AF633"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#3B7AF64D"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#162647"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#0A1429"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#0A1429B3"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#162647B3"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#1C3057"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#233C67"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#162647"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#233C67"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#0A1429B3"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#101D38B3"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#162647B3"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#1C3057B3"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#0A1429B3"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#101D38B3"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#162647"
+    ],
+    "BG_BACKDROP": [
+      "#0A142999"
+    ],
+    "HOME_BACKGROUND": [
+      "#101D38B3"
+    ],
+    "BORDER_FAINT": [
+      "#1C3057"
+    ],
+    "BORDER_STRONG": [
+      "#233C67"
+    ],
+    "BORDER_SUBTLE": [
+      "#101D38"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#162647"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#1C3057"
+    ],
+    "CHANNEL_ICON": [
+      "#6BE4FF"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#162647"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#C8E0F4"
+    ],
+    "EMBED_BACKGROUND": [
+      "#162647"
+    ],
+    "HEADER_PRIMARY": [
+      "#E8F7FF"
+    ],
+    "HEADER_SECONDARY": [
+      "#C8E0F4"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#E8F7FF"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#C8E0F4"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#89A7CE"
+    ],
+    "INTER
