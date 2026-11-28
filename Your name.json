@@ -1,7 +1,7 @@
 {
-  "Meow": "Your Name",
+  "name": "Your Name",
   "description": "Deep midnight navy theme inspired by Your Name with glowing comet cyan, electric blue, and starlight accents",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "meow294",
@@ -488,8 +488,8 @@
   },
   "spec": 2,
   "background": {
-    "url": "https://github.com/meow294/Your-name/raw/main/20ffe419796909feca129d6ab0e846ee.gif",
+    "url": "https://raw.githubusercontent.com/meow294/Your-name/main/20ffe419796909feca129d6ab0e846ee.gif?raw=1",
     "alpha": 0.45,
     "blur": 0.2
   }
-}
+  }
